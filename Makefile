@@ -1,4 +1,4 @@
 all:
-	g++-13 -O3 solution.cpp -o code
+	g++ -O3 solution.cpp -o code
 clean:
 	rm -f code
